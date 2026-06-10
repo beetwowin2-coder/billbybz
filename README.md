@@ -1,3 +1,41 @@
+# SabaiBill — SME Document Management System
+
+Create, chain, and export sales documents in one place. **SabaiBill** lets SMEs generate quotations through to invoices, auto-calculate taxes, and print/save PDFs — with full Thai/English bilingual support.
+
+🔗 **Live demo:** https://baibillbybez.onrender.com/login
+> One-button demo entry (shared demo DB). Built for trial/demo — not for sensitive data without an added security layer.
+
+---
+
+## ✨ Features
+- Create & store **QT** (quotation), **SO** (sales order), **DO** (delivery order), **IV** (invoice)
+- **Chain documents** — QT → SO → DO/IV without re-entering data
+- Auto-calculate **VAT**, discounts, **withholding tax (WHT)**, and net totals
+- Configure company info, bank details, terms, templates, signatures, payment QR, currency
+- **Print / save PDF** directly from the preview page
+- Customer & product management with autocomplete search
+- **Bilingual TH/EN** interface and document fields (in-app toggle)
+
+## 🛠️ Tech Stack
+**Frontend:** React · **Backend:** Node.js · **ORM/DB:** Prisma · PostgreSQL
+
+## ▶️ Run Locally
+```bash
+npm install
+npx prisma generate
+npx prisma migrate dev
+npm run dev
+```
+> Add a `.env` with `DATABASE_URL` (see `.env.example`).
+
+## 📌 Status & Roadmap
+- Improving QT → SO → DO/IV guidance so users always "know the next step"
+- More flexible fields/layouts per document type
+- Replacing hard-coded field mapping (doc ↔ React state) with a cleaner schema layer
+
+---
+*A focused step beyond my [Mini-ERP](https://github.com/beetwowin2-coder/minierpbybez) — [more projects](https://github.com/beetwowin2-coder).*
+
 # SabaiBill
 
 **SabaiBill** เป็นเว็บแอปสำหรับธุรกิจขนาดเล็กที่ต้องการออกเอกสารซื้อขายครบวงจรในที่เดียว — ตั้งแต่ใบเสนอราคาไปจนถึงใบแจ้งหนี้ พร้อมตั้งค่าบริษัท เทมเพลต พิมพ์ และบันทึก PDF
